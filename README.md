@@ -4,12 +4,19 @@ CFD Research done in Spring '26 semester under Prof. Alec Linot
 This repo explores finite-difference simulation of 2D lid-driven cavity flow using JAX, including validation against a NumPy baseline and gradient-based optimization of the lid velocity schedule.
 
 ## File Structure
+
+```
 JAX_CFD_CAVITYFLOW/
+├── LICENSE
+├── README.md
+├── .gitignore
+├── requirements.txt
 └── cavityFlow/
-├── cavity_flow_jax.ipynb
-├── validation_numpy_vs_jax.ipynb
-├── 2D_lid_warmstart_lbfgs.ipynb
-└── 2D_lid_warmstart_lbfgs_fourier_velocity.ipynb
+    ├── cavity_flow_jax.ipynb
+    ├── validation_numpy_vs_jax.ipynb
+    ├── 2D_lid_warmstart_lbfgs.ipynb
+    └── 2D_lid_warmstart_lbfgs_fourier_velocity.ipynb
+```
 
 ## Notebooks
 
